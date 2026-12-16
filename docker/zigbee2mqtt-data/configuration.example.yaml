@@ -1,0 +1,18 @@
+# Copiar para configuration.yaml ANTES do primeiro arranque:
+#   cp zigbee2mqtt-data/configuration.example.yaml zigbee2mqtt-data/configuration.yaml
+homeassistant:
+  enabled: true
+frontend:
+  enabled: true
+  port: 8080
+mqtt:
+  base_topic: zigbee2mqtt
+  server: mqtt://mosquitto:1883
+serial:
+  port: /dev/ttyACM0
+  adapter: ember
+advanced:
+  log_level: info
+  network_key: GENERATE
+  pan_id: GENERATE
+  ext_pan_id: GENERATE

@@ -1,0 +1,4 @@
+# Dados gerados em execução (incluem as chaves da rede Zigbee): não enviar para o GitHub
+zigbee2mqtt-data/*
+!zigbee2mqtt-data/configuration.example.yaml
+homeassistant-config/
